@@ -34,7 +34,6 @@ Most hospitals still manage OPD queues manually — patients walk in without boo
 4. **Arrives on time** — check-in logged by admin in real-time
 
 
-
 ## Results
 - ✅ 40% reduction in average patient waiting time (simulation testing)
 - ✅ Significant drop in no-show rates due to SMS reminders
